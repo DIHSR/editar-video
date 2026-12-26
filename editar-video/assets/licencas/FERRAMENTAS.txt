@@ -1,0 +1,40 @@
+LICENÇAS DAS FERRAMENTAS
+
+Todas permitem uso comercial. A única com uma condição especial é o GSAP, explicada abaixo.
+
+INCLUÍDAS NO PACOTE
+- Barlow Semi Condensed (fonte): SIL Open Font License 1.1. Texto em OFL-Barlow.txt
+- JetBrains Mono (fonte): SIL Open Font License 1.1. Texto em OFL-JetBrainsMono.txt
+
+BAIXADAS NA INSTALAÇÃO, DOS SITES OFICIAIS (não fazem parte do pacote)
+Fala
+- WhisperX: BSD de 2 cláusulas
+- Whisper large-v3-turbo e small (modelos) e faster-whisper: MIT
+- wav2vec2-large-xlsr-53-portuguese (modelo): Apache 2.0
+- CTranslate2: MIT
+
+Rosto, mãos e corpo
+- YuNet (modelo de rosto): MIT
+- MediaPipe e seus modelos: Apache 2.0
+- OpenCV: Apache 2.0
+
+Recorte e profundidade (modo completo)
+- BEN2: MIT
+- Depth Anything V2 Small (modelo): Apache 2.0
+  As versões Base e Large NÃO permitem uso comercial e não são usadas aqui. Não troque o modelo por elas em trabalhos pagos.
+- PyTorch: BSD de 3 cláusulas. Inclui componentes CUDA da NVIDIA, sob os termos da NVIDIA
+- Transformers: Apache 2.0
+
+Animação e vídeo
+- HyperFrames: Apache 2.0
+- GSAP: licença "Standard" da Webflow. O uso é gratuito, inclusive comercial.
+  Condição: não pode ser usado em ferramentas de criação visual de animações sem código que concorram com a Webflow. Termos em gsap.com/standard-license
+- FFmpeg (versão de gyan.dev): GPL 3
+- Chrome Headless Shell (navegador que desenha as animações): licenças do Chromium e termos do Google
+
+Base
+- Python: PSF License
+- Node.js: MIT
+- uv: Apache 2.0 ou MIT
+
+As bibliotecas menores que essas ferramentas trazem têm as próprias licenças, guardadas na pasta de instalação.
