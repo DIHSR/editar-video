@@ -1,0 +1,5 @@
+faster-whisper
+mediapipe
+opencv-contrib-python
+numpy
+pillow

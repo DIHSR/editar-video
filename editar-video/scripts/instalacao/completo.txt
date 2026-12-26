@@ -1,0 +1,10 @@
+whisperx
+faster-whisper
+mediapipe
+opencv-contrib-python
+numpy
+pillow
+timm
+einops
+safetensors
+transformers

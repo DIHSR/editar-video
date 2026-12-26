@@ -1,0 +1,9 @@
+{
+  "name": "editar-video-animacoes",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "gsap": "3.15.1",
+    "hyperframes": "0.10.63"
+  }
+}
