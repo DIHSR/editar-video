@@ -1,0 +1,55 @@
+﻿EDITAR-VIDEO: skill gratuita para o Claude Code
+
+O QUE É
+Você grava um vídeo falando para a câmera e digita um comando. A skill corta silêncios e
+erros, sugere os efeitos que combinam com a sua fala, mostra um plano para você aprovar e
+entrega um vídeo novo ao lado do original. O original nunca é alterado.
+
+DO QUE PRECISA
+- Windows 10 ou 11, com 8 GB de memória. Não funciona em Mac.
+- Claude Code instalado. As ferramentas de edição são gratuitas, mas o Claude Code exige
+  um plano pago do Claude ou créditos.
+- Internet e espaço no disco para a primeira vez. A skill olha o seu computador e escolhe:
+    Modo leve (sem placa NVIDIA): baixa 1,2 GB e pede 5 GB livres. Tem 25 efeitos.
+    Modo completo (placa NVIDIA de 4 GB ou mais): baixa 7,3 GB e pede 18 GB livres.
+    Tem 28 efeitos e troca o fundo atrás de você.
+
+COMO INSTALAR
+1. Clique com o botão direito no arquivo editar-video.zip e escolha "Extrair tudo".
+2. Abra o Explorador de Arquivos, cole %USERPROFILE%\.claude na barra de endereço e dê Enter.
+   Se não houver uma pasta chamada skills ali dentro, crie.
+3. Copie a pasta editar-video (a que tem o arquivo SKILL.md dentro) para a pasta skills.
+4. Feche o Claude Code e abra de novo, na pasta onde está o seu vídeo.
+5. Digite /editar-video lista para ver os efeitos. Na primeira edição, a skill mostra o que
+   falta baixar e só instala depois do seu ok.
+
+EXEMPLOS DE USO
+/editar-video meu-video.mp4
+/editar-video meu-video.mp4 só legenda e zoom
+/editar-video meu-video.mp4 vertical para Reels
+
+Para usar as suas cores: /editar-video quero tudo em roxo com destaque amarelo
+
+QUANTO DEMORA
+Depende do computador e da quantidade de efeitos. A estimativa aparece no plano, antes de
+começar. No modo completo, um vídeo longo pode levar horas. Deixe o notebook na tomada e
+sem dormir. Se parar no meio, peça para continuar: ele segue de onde parou.
+
+PROBLEMAS COMUNS
+- /editar-video não aparece: confira se o caminho ficou .claude\skills\editar-video\SKILL.md,
+  sem uma pasta repetida no meio, e reabra o Claude Code.
+- O Claude pede permissão para rodar comandos: é normal, é assim que ele edita.
+- O download parou: peça para instalar de novo. Ele continua de onde parou.
+- Está muito lento: ligue na tomada, feche o navegador e os jogos, ou peça o modo leve.
+- Um nome saiu errado na tela: diga a grafia certa e peça para corrigir.
+- Um efeito ficou ruim: peça para tirar ou trocar. Assista ao vídeo todo antes de publicar.
+
+LICENÇA
+Use de graça, inclusive em trabalhos pagos. Não é permitido vender a skill. Os detalhes e as
+licenças das ferramentas estão em editar-video\assets\licencas.
+
+IDEIAS PARA DEPOIS (ainda não fazem parte da skill)
+CLAP (escolher sons), SAM 2 (seguir qualquer objeto), Demucs (separar voz e música) e
+PySceneDetect (achar trocas de cena).
+
+Leia também COMO-GRAVAR.txt antes da próxima gravação.

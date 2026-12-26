@@ -1,0 +1,17 @@
+LICENÇA DA SKILL "editar-video"
+
+Você pode, de graça:
+- usar a skill em vídeos pessoais e em trabalhos pagos, inclusive para clientes;
+- cobrar pelos vídeos que você editar com ela;
+- alterar os arquivos para o seu uso;
+- compartilhar uma cópia gratuita, desde que inclua este arquivo e a pasta "licencas".
+
+Você não pode:
+- vender, revender ou alugar a skill, alterada ou não, sozinha ou dentro de um curso, pacote, assinatura ou produto pago;
+- retirar os avisos de licença das ferramentas e das fontes.
+
+Os vídeos que você cria são seus.
+
+A skill é oferecida como está, sem garantia de funcionamento em todos os computadores e vídeos. Confira o resultado antes de publicar. Quem a distribui não responde por prejuízos causados pelo uso.
+
+Esta licença vale para os arquivos próprios da skill. As ferramentas e as fontes têm as suas licenças, listadas em FERRAMENTAS.txt. A skill não é um produto oficial da Anthropic nem das empresas citadas.
